@@ -5,6 +5,6 @@
 
 
 <BODY>
-	<?php echo '<p> Hola Caracola </p>' ; ?>
+	<?php echo '<p> Bonjour comment ça va </p>' ; ?>
 </BODY>
 </HTML>
